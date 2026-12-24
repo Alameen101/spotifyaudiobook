@@ -1,50 +1,98 @@
-# Audiobook income: StreetLib vs. Spotify direct
+# Audiobook income research: Spotify, StreetLib and other stores
 
-Researched 23 Dec 2026. Goal for 2027: $5-10 a month ($60-120 a year).
-
-Based on search summaries; the sites themselves could not be opened from the
-research session. Confirm anything marked (check) before paying or uploading.
+Updated 24 Dec 2026. Goal for 2027: $500-2,000 (assumed: earnings per month).
+[Official] = read on the company's own page. [Search] = search summary, not opened.
 
 ## Recommendation
-Publish directly through Spotify for Authors. Do not pay for StreetLib yet.
+Publish direct on Spotify for Authors, use Voices by INaudio for other stores,
+and hold off on StreetLib. Treat $500-2,000/month as a catalogue goal, not a
+one-book goal.
 
-## Comparison
-| | Spotify for Authors | StreetLib |
+**Correction:** an earlier version said Spotify was "Paused" at StreetLib. That
+label is in a product demo marked "Sample screens and data". StreetLib lists
+Spotify as a current partner.
+
+## What the goal takes (Spotify, before tax and payout fee)
+| Monthly goal | Sales at $9.99 (~$5 each) | Sales at $14.99 (~$7.50 each) | Or Premium listens at $0.19* |
+|---|---|---|---|
+| $500 | 100 | 67 | ~2,600 |
+| $2,000 | 400 | 267 | ~10,500 |
+
+*One distributor's average per listen/copy [Search]. Spotify publishes no rate.
+
+## Spotify audiobook use
+- More than half of eligible Premium users in English-language markets have played
+  an audiobook (Oct 2025) [Search, Spotify newsroom]. Ever played, not regular use.
+- 52% of its audiobook audience is 18-34 (Oct 2025) [Search].
+- Monthly listeners up nearly 40% in a year; over 1M Audiobooks+ subscribers
+  (Oct 2026) [Search].
+- Expanding to 180+ markets by the end of 2026 [Official].
+
+## Spotify for Authors [Official]
+- Free, non-exclusive, up to 20 uploads a week.
+- 50% of the list price you set, plus a share of the Premium listening pool.
+- Paid monthly (Premium pool quarterly), $10 minimum, $0.30 fee, bank account only,
+  first payout after 30 days.
+- Digital voice accepted if disclosed.
+- Free tool turns an EPUB into a digital-voice audiobook: lifetime limit 5 per
+  account, 500,000 characters, English/Spanish, payment profile in a supported
+  country (US, UK, Canada, Australia, Ireland and others).
+
+## Audience and genres
+- 58% of US adults have ever listened; 35% of those in the last month [Search, APA 2026].
+- Listeners by age (2024, secondary source): 18-29 32%, 30-44 30%, 45-60 23%, 60+ 15%.
+- Spotify's top genres 2026: fiction & literature, mystery & thriller, sci-fi &
+  fantasy, romance, biography & memoir [Search].
+- Why they listen: multitasking 86%, on the go 84%, less screen time 70% [Search].
+- AI-voiced titles: 0.03% of 2025 US audiobook revenue; willingness to try AI
+  narration fell from 70% to 61% [Search].
+
+## Other places to sell
+| Place | Pay | Note |
 |---|---|---|
-| Cost | No distribution fee | EUR 299 once (its pricing page) or $99/year (reviews, another StreetLib page) (check) |
-| Your share | 50% of the list price you set on direct sales | 85% of what the store pays StreetLib |
-| Premium listening | Share of a per-country pool; no published rate | Same pool, less StreetLib's cut (inferred) |
-| Reaches Spotify? | Yes | StreetLib's product page lists Spotify Audiobook as "Paused" (check) |
-| Payout | Sales monthly, Premium listening quarterly | Quarterly; minimum EUR 30 PayPal, EUR 200 bank transfer (check) |
+| Audible (ACX) | New model: 50% exclusive, 30% non-exclusive | Exclusive blocks Spotify; sources conflict on AI narration |
+| Google Play Books | 52% or 70%, sources conflict | Accepts AI narration |
+| Kobo | About 45% | Accepts AI narration |
+| Voices by INaudio | Takes about 20% | Linked from Spotify; reaches Apple, Google, Audible; sources conflict on AI files |
+| Author's Republic | Not found | Accepts disclosed AI narration |
+All [Search], except INaudio's Spotify link and stores [Official].
 
-## What $5-10 a month takes (Spotify direct, before payout fees and tax)
-| List price | You earn per sale | Sales needed a month |
-|---|---|---|
-| $4.99 | about $2.50 | 2-4 |
-| $9.99 | about $5.00 | 1-2 |
+## StreetLib
+- Italian distributor, not a store: one upload goes to 50+ outlets [Official].
+- EUR 299 once, non-refundable, and buying does not guarantee approval [Official].
+- Pays 85% of net, quarterly. Minimum EUR 30 PayPal (2% fee, max EUR 12) or
+  EUR 200 bank transfer [Official].
+- Partners include Spotify, Apple, Google Play, Kobo, Storytel, OverDrive,
+  Everand, ElevenReader, BookBeat [Official]. Which ones take audio is not stated.
+- May block: rights you cannot document (PLR), copycat titles, summaries, AI books
+  not labelled as AI or of low quality [Official].
+- Public-domain books allowed, but not sent to Google Play, Apple or OverDrive [Official].
+- Are people selling? It shows author testimonials, but no sales figures found.
+- Trustpilot about 3.1/5 from 264 reviews. Several report withheld royalties or
+  closed accounts, including one of about EUR 6,549 due 30 Nov 2026. StreetLib's
+  replies cite policy breaches or fraud. Neither side verified [Search].
 
-One distributor reported $0.19 per Spotify listen/copy across its catalogue. At
-that rate, $5-10 is about 27-53 listens a month. One data point, not a forecast.
+## Open questions
+- Author's country, budget, existing books, and human or digital narration.
 
-## AI narration
-- Third-party guides say Spotify accepts it if you tick the digital voice box at
-  upload. One guide calls it an invite-only beta (check).
-- These titles reportedly stay on Spotify and are not passed to partner stores.
-
-## Still open
-- Can the author's country sign up, and what are its payout minimum and fees?
-- Spotify's rules on public-domain books: nothing found.
-- StreetLib: is Spotify still paused, and what is the current price?
-
-## Sources
-- https://www.streetlib.com/pricing
-- https://www.streetlib.com/pro-plan-lifetime
-- https://www.streetlib.com/streetlib-os
-- https://help.streetlib.com/article/670-getting-paid
-- https://bookbird.io/software/streetlib/
+## Main sources
+- https://support.spotify.com/us/authors/article/uploading-audiobooks/
+- https://support.spotify.com/us/authors/article/how-and-when-you-get-paid-with-spotify-payouts/
+- https://support.spotify.com/us/authors/article/digital-voice-narration/
+- https://support.spotify.com/us/authors/article/audiobook-creation-limit/
+- https://support.spotify.com/us/authors/article/getting-access-to-audiobook-creation-tools/
+- https://support.spotify.com/us/authors/article/audiobooks-availability/
 - https://authors.spotify.com/blog/how-audiobook-royalties-work
-- https://support.spotify.com/us/authors/article/spotify-for-authors-distribution-terms/
-- https://support.spotify.com/jm/authors/article/royalty-reports/
-- https://www.parlixa.com/blog/ai-narrated-audiobooks-platform-rules
-- https://vois.so/blog/where-to-publish-ai-narrated-audiobooks
+- https://newsroom.spotify.com/2025-10-15/audiobooks-in-premium-two-year-anniversary/
+- https://newsroom.spotify.com/2026-10-07/audiobooks-global-expansion/
+- https://www.streetlib.com/pricing
+- https://www.streetlib.com/distribution-partners
+- https://help.streetlib.com/article/670-getting-paid
+- https://help.streetlib.com/article/421-streetlib-content-integrity-guidelines
+- https://help.streetlib.com/article/383-public-domain-books
+- https://www.trustpilot.com/review/streetlib.com
+- https://help.acx.com/s/article/choose-a-distribution-option
+- https://www.audiopub.org/surveys
+- https://www.bookishelf.com/audiobook-statistics-2026/
+- https://www.yahoo.com/entertainment/music/new-albums/articles/spotify-wrapped-2026-reveals-top-130139857.html
 - https://lex.audio/blog/how-much-do-authors-make-from-audiobooks
