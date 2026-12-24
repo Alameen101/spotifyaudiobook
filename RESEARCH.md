@@ -72,8 +72,35 @@ All [Search], except INaudio's Spotify link and stores [Official].
   closed accounts, including one of about EUR 6,549 due 30 Nov 2026. StreetLib's
   replies cite policy breaches or fraud. Neither side verified [Search].
 
+## How the business works (starting from zero)
+1. Own the rights: write a book, pay for one with a written rights transfer, or
+   use a public-domain text whose status you have checked.
+2. Turn it into audio: read it yourself, hire a narrator, or use a digital voice.
+3. Upload audio, square cover and details to Spotify for Authors. No ISBN needed.
+   First title can take 3-5 days. Payment profile must be finished first [Official].
+4. Spotify counts purchases (50% of list price) and Premium listening (pool share).
+5. Paid monthly by bank transfer once the balance reaches $10 [Official].
+
+## Fraud cases, and how they ended [Search]
+| Case | What happened | Outcome |
+|---|---|---|
+| Michael Smith (music) | Up to 10,000 bot accounts played AI songs, 2017-2024 | Guilty plea; 18 months prison (6 Oct 2026); forfeits $8.09M |
+| Publishing.com / Mikkelsen brothers | FTC: sold e-book and audiobook courses with misleading earnings claims, refunds and reviews | $1.5M, final order July 2026 |
+| PageTurner Press | Allegedly took $44M+ from authors with fake publishing and film deals | Three indicted Jan 2025; one later guilty plea; sentence not found |
+| Kindle Unlimited page reads | Fake accounts allegedly inflated page reads for a 40% cut | Amazon filed arbitration; outcome not found |
+| ACX promo codes | Free codes sold or self-redeemed to earn royalties | ACX stopped paying on free codes, March 2020; some authors say wrongly accused |
+No prosecuted case of bots on audiobooks was found.
+
+Spotify's audiobook terms ban bots, scripts and other artificial listening, and use
+of other people's work. It can hold pay while investigating, cancel the pay tied to
+abuse, and remove books or accounts. If it finds no breach, payment resumes.
+
+StreetLib: complaints and company replies only. No court case, regulator action or
+press investigation found, so fraud by StreetLib is not established.
+
 ## Open questions
-- Author's country, budget, existing books, and human or digital narration.
+- Starting from zero (no book yet). Still need: country, budget, topic, and human
+  or digital narration.
 
 ## Main sources
 - https://support.spotify.com/us/authors/article/uploading-audiobooks/
@@ -96,3 +123,11 @@ All [Search], except INaudio's Spotify link and stores [Official].
 - https://www.bookishelf.com/audiobook-statistics-2026/
 - https://www.yahoo.com/entertainment/music/new-albums/articles/spotify-wrapped-2026-reveals-top-130139857.html
 - https://lex.audio/blog/how-much-do-authors-make-from-audiobooks
+- https://authors.spotify.com/blog/how-to-publish-an-audiobook
+- https://www.spotify.com/us/legal/spotify-for-authors-opt-in-distribution-terms/
+- https://www.justice.gov/usao-sdny/pr/north-carolina-man-sentenced-18-months-prison-super-intelligence-assisted-music
+- https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-approves-final-order-against-publishingcom-settling-allegations-it-misled-consumers
+- https://www.justice.gov/usao-sdca/pr/three-indicted-and-internet-domain-seized-44-million-nationwide-book-publishing-scam
+- https://www.justice.gov/usao-sdca/pr/defendant-pleads-guilty-48-million-nationwide-book-publishing-scam-targeting-hundreds
+- https://the-digital-reader.com/amazon-files-suit-authors-publishers-scamming-kindle-store/
+- https://indiesunlimited.com/2020/04/14/trouble-in-audible/
